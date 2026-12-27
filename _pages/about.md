@@ -12,4 +12,4 @@ My work involves observations from the James Webb Space Telescope (JWST), Euclid
 ## Links
 
 - [GitHub](https://github.com/bangzhengsun)
-- [Curriculum Vitae](/files/BSun_CV_v2026Oct.pdf)
+- [Curriculum Vitae](/files/BSun_CV.pdf)
